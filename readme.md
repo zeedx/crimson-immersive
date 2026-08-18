@@ -2,16 +2,23 @@
 
 A gameplay overhaul of Crimsonland focused on more tactical, realistic and immersive combat.
 
-## Changes
+## Implemented
 
 - **Run or shoot** — the player cannot move and fire at the same time.
-- **Limited ammunition** — ammo runs out, forcing you to search for weapons and ammunition.
-- **Manual reloading** — weapons reload only when the player presses the reload key.
-- **Enemy perception** — enemies have limited vision and react to sound. Noise can also be used as a distraction.
-- **Physical environment** — trees, walls, crates, barrels and other obstacles are added to the battlefield.
-- **Durable objects** — crates and other objects don't simply break after a few bullets.
-- **Hitscan bullets** — conventional firearms use instant bullet trajectories instead of slow projectiles.
-- **Physical power-ups** — speed boost becomes an adrenaline injection; reaction boost becomes an amphetamine dose.
+- **Limited ammunition** — weapons can run out of ammo.
+- **Manual reloading** — weapons no longer reload automatically.
+- **Faster bullets** — conventional firearm projectiles travel much faster.
+- **Reduced bullet spread** — firearms are more accurate.
+- **Physical obstacles** — basic walls/barriers have been added with collision for players and enemies.
+
+## Planned
+
+- **Hitscan bullets** — replace conventional bullet projectiles with instantaneous trajectories.
+- **Enemy perception** — limited vision range and reaction to sound.
+- **Distractions** — use noise to manipulate enemy behavior.
+- **Environment** — trees, walls, fences, crates and barrels.
+- **Durable objects** — objects such as wooden crates won't break after just a few shots.
+- **Physical power-ups** — speed boost becomes an adrenaline injection and reaction boost becomes an amphetamine dose.
 
 ## Goal
 
